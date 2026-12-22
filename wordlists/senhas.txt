@@ -1,0 +1,10 @@
+msfadmin
+123456
+password
+admin
+toor
+letmein
+senha123
+qwerty
+abc123
+user

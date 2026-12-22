@@ -319,7 +319,7 @@ Com base nos cenários testados, seguem as principais recomendações para reduz
 
 ## Autor
 
-> Eduardo Amorim
-> LinkedIn: linkedin.com/in/eduamorim319
+> Autor: Eduardo Amorim  
+> LinkedIn: linkedin.com/in/eduamorim319  
 > E-mail: eduardoamorim1@proton.me
 
